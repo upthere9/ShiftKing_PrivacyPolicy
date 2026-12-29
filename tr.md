@@ -38,7 +38,7 @@ Aşağıdaki veriler yalnızca kullanıcı bunları sağlamayı seçtiğinde Şi
 - Vardiya gönderme özelliğiyle gönderilen çalışma vardiyaları.
 - Vardiya gönderirken girilen iletişim bilgileri ve yorumlar ile bunlarla birlikte gönderilen cihaz tanımlayıcısı (iOS: IDFV, Android: Android ID).
 
-Gönderilen vardiyalar yalnızca varsayılan vardiya veritabanını geliştirmek amacıyla incelenir.
+Gönderilen vardiyalar, geliştirici tarafından incelendikten sonra varsayılan vardiya veritabanına eklenebilir ve diğer kullanıcılar tarafından aranıp kullanılabilir. Vardiyayla birlikte gönderilen iletişim bilgileri, yorumlar ve cihaz tanımlayıcısı diğer kullanıcılara açıklanmaz.
 
 ### 2.3 Otomatik Olarak Toplanabilecek Veriler
 
@@ -101,6 +101,8 @@ Kullanıcı etkinleştirirse, uygulama verilerinin yedeklenmesi ve geri yüklenm
 ## 6. Vardiya Gönderimi
 
 Çalışma vardiyaları yalnızca kullanıcı açıkça göndermeyi seçtiğinde Şirkete iletilir.
+
+Gönderilen vardiyalar, geliştirici tarafından incelendikten sonra varsayılan vardiya veritabanına eklenebilir ve diğer kullanıcılar tarafından aranıp kullanılabilir. Vardiyayla birlikte gönderilen iletişim bilgileri, yorumlar ve cihaz tanımlayıcısı diğer kullanıcılara açıklanmaz.
 
 Gönderilmeyen kişisel vardiyalar yalnızca kullanıcının cihazında saklanır.
 

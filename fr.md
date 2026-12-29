@@ -38,7 +38,7 @@ Les données suivantes ne sont transmises à la Société que lorsque l’utilis
 - Plannings de travail soumis via la fonction d’envoi de plannings.
 - Coordonnées et commentaires saisis lors de l’envoi d’un planning, ainsi qu’un identifiant de l’appareil (IDFV sur iOS, Android ID sur Android).
 
-Les plannings soumis sont examinés par le développeur uniquement dans le but d’améliorer la base de données des plannings par défaut.
+Après examen par le développeur, les plannings envoyés peuvent être ajoutés à la base de données des plannings par défaut, où d’autres utilisateurs peuvent les rechercher et les utiliser. Les coordonnées, les commentaires et l’identifiant de l’appareil transmis avec un planning ne sont pas divulgués aux autres utilisateurs.
 
 ### 2.3 Données pouvant être collectées automatiquement
 
@@ -114,7 +114,7 @@ L’Application comprend une fonction facultative permettant d’envoyer des pla
 
 Les plannings ne sont transmis à la Société que lorsque l’utilisateur choisit expressément de les envoyer.
 
-Les plannings envoyés sont utilisés exclusivement pour examen et pour améliorer la base de données des plannings par défaut.
+Après examen par le développeur, les plannings envoyés peuvent être ajoutés à la base de données des plannings par défaut, où d’autres utilisateurs peuvent les rechercher et les utiliser. Les coordonnées, les commentaires et l’identifiant de l’appareil transmis avec un planning ne sont pas divulgués aux autres utilisateurs.
 
 Les plannings personnels qui ne sont pas envoyés volontairement restent stockés uniquement sur l’appareil de l’utilisateur et ne sont pas transmis aux serveurs de la Société.
 

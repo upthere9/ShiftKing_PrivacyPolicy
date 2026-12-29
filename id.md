@@ -38,7 +38,7 @@ Data berikut hanya dikirimkan kepada Perusahaan apabila pengguna memilih untuk m
 - Jadwal kerja yang dikirim melalui fitur pengiriman jadwal.
 - Informasi kontak dan komentar yang dimasukkan saat mengirim jadwal, beserta pengidentifikasi perangkat (IDFV di iOS, Android ID di Android).
 
-Jadwal yang dikirim hanya ditinjau oleh pengembang untuk meningkatkan basis data jadwal kerja bawaan.
+Setelah ditinjau oleh pengembang, jadwal yang dikirim dapat ditambahkan ke basis data jadwal kerja bawaan sehingga pengguna lain dapat mencari dan menggunakannya. Informasi kontak, komentar, dan pengidentifikasi perangkat yang dikirim bersama jadwal tidak diungkapkan kepada pengguna lain.
 
 ### 2.3 Data yang Dapat Dikumpulkan Secara Otomatis
 
@@ -112,7 +112,7 @@ Aplikasi menyediakan fitur opsional untuk mengirim jadwal kerja.
 
 Jadwal hanya dikirim kepada Perusahaan apabila pengguna secara eksplisit memilih untuk mengirimkannya.
 
-Jadwal yang dikirim hanya digunakan untuk ditinjau dan meningkatkan basis data jadwal kerja bawaan.
+Setelah ditinjau oleh pengembang, jadwal yang dikirim dapat ditambahkan ke basis data jadwal kerja bawaan sehingga pengguna lain dapat mencari dan menggunakannya. Informasi kontak, komentar, dan pengidentifikasi perangkat yang dikirim bersama jadwal tidak diungkapkan kepada pengguna lain.
 
 Jadwal pribadi yang tidak dikirim tetap disimpan hanya di perangkat pengguna dan tidak dikirim ke server Perusahaan.
 

@@ -38,7 +38,7 @@ I seguenti dati vengono trasmessi alla Società solo quando l’utente sceglie v
 - Turni di lavoro inviati tramite la funzione di invio dei turni.
 - Recapiti e commenti inseriti al momento dell’invio dei turni, insieme a un identificativo del dispositivo (IDFV su iOS, Android ID su Android).
 
-I turni inviati vengono esaminati dallo sviluppatore esclusivamente per migliorare il database dei turni predefiniti.
+Dopo la revisione da parte dello sviluppatore, i turni inviati possono essere aggiunti al database dei turni predefiniti, dove altri utenti possono cercarli e utilizzarli. I recapiti, i commenti e l’identificativo del dispositivo trasmessi insieme ai turni non vengono divulgati ad altri utenti.
 
 ### 2.3 Dati che possono essere raccolti automaticamente
 
@@ -114,7 +114,7 @@ L’Applicazione include una funzione opzionale per l’invio dei turni di lavor
 
 I turni vengono trasmessi alla Società solo quando l’utente sceglie espressamente di inviarli.
 
-I turni inviati vengono utilizzati esclusivamente per la revisione e per migliorare il database dei turni predefiniti.
+Dopo la revisione da parte dello sviluppatore, i turni inviati possono essere aggiunti al database dei turni predefiniti, dove altri utenti possono cercarli e utilizzarli. I recapiti, i commenti e l’identificativo del dispositivo trasmessi insieme ai turni non vengono divulgati ad altri utenti.
 
 I turni personali che non vengono inviati volontariamente rimangono archiviati solo sul dispositivo dell’utente e non vengono trasmessi ai server della Società.
 

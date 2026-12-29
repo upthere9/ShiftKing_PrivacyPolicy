@@ -38,7 +38,7 @@ Die folgenden Informationen werden nur dann an das Unternehmen übermittelt, wen
 - Schichtpläne, die über die Funktion zur Einreichung von Schichtplänen freiwillig übermittelt werden
 - Kontaktdaten und Kommentare, die der Nutzer beim Einreichen eines Schichtplans eingibt, zusammen mit einer Gerätekennung (iOS: IDFV, Android: Android-ID)
 
-Eingereichte Schichtpläne werden vom Entwickler ausschließlich zum Zweck der Verbesserung der Standard-Schichtplandatenbank geprüft.
+Eingereichte Schichtpläne können nach Prüfung durch den Entwickler in die Standard-Schichtplandatenbank aufgenommen werden, sodass andere Nutzer sie suchen und verwenden können. Die zusammen mit einem Schichtplan übermittelten Kontaktdaten, Kommentare und die Gerätekennung werden anderen Nutzern nicht offengelegt.
 
 ### 2.3 Informationen, die automatisch erfasst werden können
 
@@ -114,7 +114,7 @@ Die App enthält eine optionale Funktion zur Einreichung von Schichtplänen.
 
 Schichtpläne werden nur dann an das Unternehmen übermittelt, wenn der Nutzer dies ausdrücklich auswählt.
 
-Eingereichte Schichtpläne werden ausschließlich zum Zweck der Prüfung und Verbesserung der Standard-Schichtplandatenbank verwendet.
+Eingereichte Schichtpläne können nach Prüfung durch den Entwickler in die Standard-Schichtplandatenbank aufgenommen werden, sodass andere Nutzer sie suchen und verwenden können. Die zusammen mit einem Schichtplan übermittelten Kontaktdaten, Kommentare und die Gerätekennung werden anderen Nutzern nicht offengelegt.
 
 Persönliche Schichtpläne, die nicht freiwillig eingereicht werden, bleiben ausschließlich auf dem Gerät des Nutzers gespeichert und werden nicht an die Server des Unternehmens übermittelt.
 

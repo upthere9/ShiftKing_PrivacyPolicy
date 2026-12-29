@@ -38,7 +38,7 @@ The following information is transmitted to the Company only when you choose to 
 - Shift schedules voluntarily submitted through the schedule submission feature
 - Contact details and comments you enter when submitting a shift schedule, together with a device identifier (IDFV on iOS, Android ID on Android)
 
-Submitted schedules are reviewed by the developer solely for the purpose of improving the default shift schedule database.
+After review by the developer, submitted schedules may be added to the default shift schedule database, where other users can find and use them. The contact details, comments, and device identifier sent with a submission are not disclosed to other users.
 
 ### 2.3 Information Automatically Collected
 
@@ -114,7 +114,7 @@ The App includes an optional shift schedule submission feature.
 
 Schedules are transmitted to the Company only when the user explicitly chooses to submit them.
 
-Submitted schedules are reviewed solely for the purpose of improving the default shift schedule database.
+After review by the developer, submitted schedules may be added to the default shift schedule database, where other users can find and use them. The contact details, comments, and device identifier sent with a submission are not disclosed to other users.
 
 Personal schedules that are not voluntarily submitted remain stored only on the user's device and are not transmitted to the Company's servers.
 

@@ -38,7 +38,7 @@ Następujące dane są przekazywane Firmie wyłącznie wtedy, gdy użytkownik do
 - Grafiki pracy przesłane za pomocą funkcji przesyłania grafików.
 - Dane kontaktowe i komentarze wpisane podczas przesyłania grafiku wraz z identyfikatorem urządzenia (iOS: IDFV, Android: Android ID).
 
-Przesłane grafiki są wykorzystywane wyłącznie do ulepszania domyślnej bazy grafików.
+Po sprawdzeniu przez dewelopera przesłane grafiki mogą zostać dodane do domyślnej bazy grafików, gdzie inni użytkownicy mogą je wyszukiwać i z nich korzystać. Dane kontaktowe, komentarze i identyfikator urządzenia przesłane wraz z grafikiem nie są ujawniane innym użytkownikom.
 
 ### 2.3 Dane zbierane automatycznie
 
@@ -108,7 +108,7 @@ Aplikacja zawiera opcjonalną funkcję przesyłania grafików pracy.
 
 Grafiki są przesyłane do Firmy wyłącznie wtedy, gdy użytkownik wyraźnie zdecyduje się je wysłać.
 
-Przesłane grafiki służą wyłącznie do przeglądu i ulepszania domyślnej bazy grafików.
+Po sprawdzeniu przez dewelopera przesłane grafiki mogą zostać dodane do domyślnej bazy grafików, gdzie inni użytkownicy mogą je wyszukiwać i z nich korzystać. Dane kontaktowe, komentarze i identyfikator urządzenia przesłane wraz z grafikiem nie są ujawniane innym użytkownikom.
 
 Grafiki, które nie zostały dobrowolnie przesłane, pozostają wyłącznie na urządzeniu użytkownika.
 

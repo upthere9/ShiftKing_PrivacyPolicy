@@ -38,7 +38,7 @@ Los siguientes datos solo se transmiten a la Empresa cuando el usuario decide pr
 - Horarios de trabajo enviados mediante la función de envío de horarios.
 - Datos de contacto y comentarios introducidos al enviar un horario, junto con un identificador del dispositivo (IDFV en iOS, Android ID en Android).
 
-Los horarios enviados son revisados por el desarrollador únicamente con el fin de mejorar la base de datos de horarios predeterminados.
+Tras la revisión del desarrollador, los horarios enviados pueden añadirse a la base de datos de horarios predeterminados, donde otros usuarios pueden buscarlos y utilizarlos. Los datos de contacto, los comentarios y el identificador del dispositivo enviados junto con el horario no se revelan a otros usuarios.
 
 ### 2.3 Datos que pueden recopilarse automáticamente
 
@@ -114,7 +114,7 @@ La Aplicación incluye una función opcional para enviar horarios de trabajo.
 
 Los horarios solo se transmiten a la Empresa cuando el usuario decide enviarlos expresamente.
 
-Los horarios enviados se utilizan exclusivamente para su revisión y para mejorar la base de datos de horarios predeterminados.
+Tras la revisión del desarrollador, los horarios enviados pueden añadirse a la base de datos de horarios predeterminados, donde otros usuarios pueden buscarlos y utilizarlos. Los datos de contacto, los comentarios y el identificador del dispositivo enviados junto con el horario no se revelan a otros usuarios.
 
 Los horarios personales que no se envían voluntariamente permanecen almacenados únicamente en el dispositivo del usuario y no se transmiten a los servidores de la Empresa.
 

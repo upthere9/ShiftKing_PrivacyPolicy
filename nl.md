@@ -38,7 +38,7 @@ De volgende gegevens worden alleen aan het Bedrijf verstrekt wanneer de gebruike
 - Werkroosters die via de functie voor het indienen van roosters worden verzonden.
 - Contactgegevens en opmerkingen die bij het indienen van een rooster worden ingevoerd, samen met een apparaat-ID (IDFV op iOS, Android ID op Android).
 
-Ingediende werkroosters worden uitsluitend beoordeeld om de standaardroosterdatabase te verbeteren.
+Na beoordeling door de ontwikkelaar kunnen ingediende werkroosters worden toegevoegd aan de standaardroosterdatabase, waar andere gebruikers ze kunnen zoeken en gebruiken. De contactgegevens, opmerkingen en apparaat-ID die met een rooster worden meegestuurd, worden niet aan andere gebruikers bekendgemaakt.
 
 ### 2.3 Gegevens die automatisch kunnen worden verzameld
 
@@ -110,7 +110,7 @@ De App bevat een optionele functie voor het indienen van werkroosters.
 
 Werkroosters worden alleen naar het Bedrijf verzonden wanneer de gebruiker daar uitdrukkelijk voor kiest.
 
-Ingediende werkroosters worden uitsluitend gebruikt om de standaardroosterdatabase te beoordelen en te verbeteren.
+Na beoordeling door de ontwikkelaar kunnen ingediende werkroosters worden toegevoegd aan de standaardroosterdatabase, waar andere gebruikers ze kunnen zoeken en gebruiken. De contactgegevens, opmerkingen en apparaat-ID die met een rooster worden meegestuurd, worden niet aan andere gebruikers bekendgemaakt.
 
 Persoonlijke werkroosters die niet vrijwillig worden ingediend, blijven uitsluitend op het apparaat van de gebruiker opgeslagen en worden niet naar de servers van het Bedrijf verzonden.
 

@@ -38,7 +38,7 @@ Os seguintes dados são enviados à Empresa somente quando o usuário opta por f
 - Escalas de trabalho enviadas por meio da função de envio de escalas.
 - Dados de contato e comentários informados ao enviar uma escala, juntamente com um identificador do dispositivo (IDFV no iOS, Android ID no Android).
 
-As escalas enviadas são revisadas pelo desenvolvedor exclusivamente com a finalidade de melhorar o banco de dados de escalas padrão.
+Após a revisão do desenvolvedor, as escalas enviadas podem ser adicionadas ao banco de dados de escalas padrão, onde outros usuários podem pesquisá-las e usá-las. Os dados de contato, os comentários e o identificador do dispositivo enviados com a escala não são divulgados a outros usuários.
 
 ### 2.3 Dados que podem ser coletados automaticamente
 
@@ -114,7 +114,7 @@ O Aplicativo inclui uma função opcional para envio de escalas de trabalho.
 
 As escalas são transmitidas à Empresa somente quando o usuário escolhe expressamente enviá-las.
 
-As escalas enviadas são utilizadas exclusivamente para revisão e para melhorar o banco de dados de escalas padrão.
+Após a revisão do desenvolvedor, as escalas enviadas podem ser adicionadas ao banco de dados de escalas padrão, onde outros usuários podem pesquisá-las e usá-las. Os dados de contato, os comentários e o identificador do dispositivo enviados com a escala não são divulgados a outros usuários.
 
 As escalas pessoais que não forem enviadas voluntariamente permanecem armazenadas apenas no dispositivo do usuário e não são transmitidas aos servidores da Empresa.
 

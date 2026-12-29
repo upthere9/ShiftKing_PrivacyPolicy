@@ -38,7 +38,7 @@ Các dữ liệu sau chỉ được gửi cho Công ty khi người dùng tự n
 - Lịch làm việc được gửi thông qua chức năng gửi lịch làm việc.
 - Thông tin liên hệ và ý kiến được nhập khi gửi lịch làm việc, cùng với mã định danh thiết bị (IDFV trên iOS, Android ID trên Android).
 
-Lịch làm việc đã gửi chỉ được nhà phát triển xem xét nhằm cải thiện cơ sở dữ liệu lịch làm việc mặc định.
+Sau khi được nhà phát triển xem xét, lịch làm việc đã gửi có thể được thêm vào cơ sở dữ liệu lịch làm việc mặc định để người dùng khác có thể tìm kiếm và sử dụng. Thông tin liên hệ, ý kiến và mã định danh thiết bị được gửi kèm sẽ không được tiết lộ cho người dùng khác.
 
 ### 2.3 Dữ liệu có thể được thu thập tự động
 
@@ -114,7 +114,7 @@ Công ty không sử dụng các quyền này cho mục đích khác ngoài nh�
 
 Lịch làm việc chỉ được gửi cho Công ty khi người dùng chủ động lựa chọn gửi.
 
-Lịch làm việc đã gửi chỉ được sử dụng để xem xét và cải thiện cơ sở dữ liệu lịch làm việc mặc định.
+Sau khi được nhà phát triển xem xét, lịch làm việc đã gửi có thể được thêm vào cơ sở dữ liệu lịch làm việc mặc định để người dùng khác có thể tìm kiếm và sử dụng. Thông tin liên hệ, ý kiến và mã định danh thiết bị được gửi kèm sẽ không được tiết lộ cho người dùng khác.
 
 Lịch làm việc cá nhân không được gửi tự nguyện sẽ chỉ được lưu trên thiết bị của người dùng và không được truyền đến máy chủ của Công ty.
 

@@ -38,7 +38,7 @@ La siguiente información solo se envía a la Empresa cuando el usuario decide p
 - Horarios de trabajo enviados mediante la función de envío de horarios.
 - Datos de contacto y comentarios ingresados al enviar un horario, junto con un identificador del dispositivo (IDFV en iOS, Android ID en Android).
 
-Los horarios enviados son revisados únicamente para mejorar la base de datos de horarios predeterminados.
+Después de la revisión del desarrollador, los horarios enviados pueden agregarse a la base de datos de horarios predeterminados, donde otros usuarios pueden buscarlos y usarlos. Los datos de contacto, los comentarios y el identificador del dispositivo enviados junto con el horario no se revelan a otros usuarios.
 
 ### 2.3 Información recopilada automáticamente
 
@@ -104,7 +104,7 @@ Si el usuario lo habilita, iCloud puede utilizarse para realizar copias de segur
 
 Los horarios solo se envían cuando el usuario decide hacerlo expresamente.
 
-Los horarios enviados son revisados únicamente para mejorar la base de datos de horarios predeterminados.
+Después de la revisión del desarrollador, los horarios enviados pueden agregarse a la base de datos de horarios predeterminados, donde otros usuarios pueden buscarlos y usarlos. Los datos de contacto, los comentarios y el identificador del dispositivo enviados junto con el horario no se revelan a otros usuarios.
 
 Los horarios personales que no sean enviados permanecen únicamente en el dispositivo del usuario.
 
