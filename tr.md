@@ -27,7 +27,7 @@ Bu Gizlilik Politikası, ShiftKing mobil uygulaması ve ilgili hizmetleri için 
 
 ShiftKing kayıt veya oturum açma gerektirmez.
 
-Şirket, Uygulama aracılığıyla ad, telefon numarası veya e-posta adresi gibi kişisel verileri doğrudan toplamaz.
+Şirket, kullanıcının 2.2 bölümünde açıklandığı şekilde kendisinin sağladığı veriler dışında, Uygulama aracılığıyla ad, telefon numarası veya e-posta adresi gibi kişisel verileri doğrudan toplamaz.
 
 ### 2.2 Kullanıcının Gönüllü Olarak Sağladığı Veriler
 
@@ -36,6 +36,7 @@ Aşağıdaki veriler yalnızca kullanıcı bunları sağlamayı seçtiğinde Şi
 - Destek e-postalarının içeriği.
 - Destek e-postalarındaki ek dosyalar.
 - Vardiya gönderme özelliğiyle gönderilen çalışma vardiyaları.
+- Vardiya gönderirken girilen iletişim bilgileri ve yorumlar ile bunlarla birlikte gönderilen cihaz tanımlayıcısı (iOS: IDFV, Android: Android ID).
 
 Gönderilen vardiyalar yalnızca varsayılan vardiya veritabanını geliştirmek amacıyla incelenir.
 
@@ -44,12 +45,12 @@ Gönderilen vardiyalar yalnızca varsayılan vardiya veritabanını geliştirmek
 Uygulamayı sağlamak, sürdürmek ve geliştirmek amacıyla aşağıdaki veriler otomatik olarak işlenebilir:
 
 - Cihaz modeli
-- iOS sürümü
+- İşletim sistemi sürümü (iOS/Android)
 - Uygulama sürümü
 - Uygulama kullanım bilgileri
 - Çökme ve tanılama bilgileri
 - Performans bilgileri
-- Reklam Kimliği (IDFA) ve reklamla ilgili bilgiler (gerektiğinde kullanıcı onayı alınarak)
+- Reklam tanımlayıcısı (iOS: IDFA, Android: Reklam Kimliği) ve reklamla ilgili bilgiler (gerektiğinde kullanıcı onayı alınarak)
 
 Bu veriler Google Firebase, Google AdMob ve reklam aracılık hizmetleri üzerinden işlenebilir.
 
@@ -102,6 +103,8 @@ Kullanıcı etkinleştirirse, uygulama verilerinin yedeklenmesi ve geri yüklenm
 Çalışma vardiyaları yalnızca kullanıcı açıkça göndermeyi seçtiğinde Şirkete iletilir.
 
 Gönderilmeyen kişisel vardiyalar yalnızca kullanıcının cihazında saklanır.
+
+Ancak vardiya türü, ekip sayısı ve kullanıcının çalıştığı şirketin adı gibi bazı bilgiler, Uygulama kullanım istatistikleri olarak işlenebilir.
 
 ---
 
@@ -163,4 +166,4 @@ Daha fazla bilgi için ilgili hizmet sağlayıcılarının gizlilik politikalar�
 
 ---
 
-**Yürürlük Tarihi:** 5 Temmuz 2026
+**Yürürlük Tarihi:** 30 Aralık 2026

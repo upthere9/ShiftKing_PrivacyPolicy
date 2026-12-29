@@ -27,7 +27,7 @@ The Company does not use personal information for any purpose other than those d
 
 ShiftKing does not require user registration or login.
 
-The Company does not directly collect personal information such as your name, phone number, or email address through the App.
+Except for information you choose to provide as described in Section 2.2, the Company does not directly collect personal information such as your name, phone number, or email address through the App.
 
 ### 2.2 Information You Voluntarily Provide
 
@@ -36,6 +36,7 @@ The following information is transmitted to the Company only when you choose to 
 - Information included in support emails
 - Files attached to support emails
 - Shift schedules voluntarily submitted through the schedule submission feature
+- Contact details and comments you enter when submitting a shift schedule, together with a device identifier (IDFV on iOS, Android ID on Android)
 
 Submitted schedules are reviewed by the developer solely for the purpose of improving the default shift schedule database.
 
@@ -44,12 +45,12 @@ Submitted schedules are reviewed by the developer solely for the purpose of impr
 The following information may be collected automatically to operate and improve the App:
 
 - Device model
-- iOS version
+- Operating system version (iOS/Android)
 - App version
 - App usage information
 - Crash and diagnostic information
 - Performance information
-- Advertising Identifier (IDFA) and advertising-related information, where applicable and subject to your consent when required
+- Advertising identifier (IDFA on iOS, Advertising ID on Android) and advertising-related information, where applicable and subject to your consent when required
 
 This information may be processed through Google Firebase, Google AdMob, and advertising mediation services.
 
@@ -116,6 +117,8 @@ Schedules are transmitted to the Company only when the user explicitly chooses t
 Submitted schedules are reviewed solely for the purpose of improving the default shift schedule database.
 
 Personal schedules that are not voluntarily submitted remain stored only on the user's device and are not transmitted to the Company's servers.
+
+However, certain schedule information, such as the schedule type, the number of crews, and the name of the user's company, may be processed as app usage statistics.
 
 ---
 
@@ -187,4 +190,4 @@ For more information about how these services process personal information, plea
 
 ---
 
-**Effective Date:** July 5, 2026
+**Effective Date:** December 30, 2026

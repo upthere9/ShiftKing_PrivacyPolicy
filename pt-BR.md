@@ -27,7 +27,7 @@ A Empresa não utiliza dados pessoais para finalidades diferentes das descritas 
 
 O ShiftKing não exige cadastro nem login.
 
-A Empresa não coleta diretamente, por meio do Aplicativo, dados pessoais como nome, número de telefone ou endereço de e-mail do usuário.
+Exceto pelos dados que o próprio usuário fornecer conforme descrito na seção 2.2, a Empresa não coleta diretamente, por meio do Aplicativo, dados pessoais como nome, número de telefone ou endereço de e-mail do usuário.
 
 ### 2.2 Dados fornecidos voluntariamente pelo usuário
 
@@ -36,6 +36,7 @@ Os seguintes dados são enviados à Empresa somente quando o usuário opta por f
 - Conteúdo incluído em e-mails de suporte.
 - Arquivos anexados a e-mails de suporte.
 - Escalas de trabalho enviadas por meio da função de envio de escalas.
+- Dados de contato e comentários informados ao enviar uma escala, juntamente com um identificador do dispositivo (IDFV no iOS, Android ID no Android).
 
 As escalas enviadas são revisadas pelo desenvolvedor exclusivamente com a finalidade de melhorar o banco de dados de escalas padrão.
 
@@ -44,12 +45,12 @@ As escalas enviadas são revisadas pelo desenvolvedor exclusivamente com a final
 Para fornecer, manter e melhorar o Aplicativo, os seguintes dados podem ser tratados automaticamente:
 
 - Modelo do dispositivo.
-- Versão do iOS.
+- Versão do sistema operacional (iOS/Android).
 - Versão do Aplicativo.
 - Informações de uso do Aplicativo.
 - Informações de falhas e diagnóstico.
 - Informações de desempenho.
-- Identificador de publicidade (Advertising Identifier, IDFA) e informações relacionadas a anúncios, quando aplicável e, se necessário, após o consentimento do usuário.
+- Identificador de publicidade (IDFA no iOS, ID de publicidade no Android) e informações relacionadas a anúncios, quando aplicável e, se necessário, após o consentimento do usuário.
 
 Esses dados podem ser tratados por meio do Google Firebase, Google AdMob e serviços de mediação de anúncios.
 
@@ -116,6 +117,8 @@ As escalas são transmitidas à Empresa somente quando o usuário escolhe expres
 As escalas enviadas são utilizadas exclusivamente para revisão e para melhorar o banco de dados de escalas padrão.
 
 As escalas pessoais que não forem enviadas voluntariamente permanecem armazenadas apenas no dispositivo do usuário e não são transmitidas aos servidores da Empresa.
+
+No entanto, algumas informações, como o tipo de escala, o número de turmas e o nome da empresa em que o usuário trabalha, podem ser tratadas como estatísticas de uso do Aplicativo.
 
 ---
 
@@ -187,4 +190,4 @@ Para obter mais informações sobre como esses serviços tratam dados pessoais, 
 
 ---
 
-**Data de vigência:** 5 de julho de 2026
+**Data de vigência:** 30 de dezembro de 2026

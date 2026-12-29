@@ -27,7 +27,7 @@ Công ty không sử dụng dữ liệu cá nhân cho các mục đích khác ng
 
 ShiftKing không yêu cầu đăng ký tài khoản hoặc đăng nhập.
 
-Công ty không trực tiếp thu thập, thông qua Ứng dụng, các dữ liệu cá nhân như tên, số điện thoại hoặc địa chỉ email của người dùng.
+Ngoại trừ dữ liệu do người dùng tự cung cấp như mô tả tại mục 2.2, Công ty không trực tiếp thu thập, thông qua Ứng dụng, các dữ liệu cá nhân như tên, số điện thoại hoặc địa chỉ email của người dùng.
 
 ### 2.2 Dữ liệu do người dùng tự nguyện cung cấp
 
@@ -36,6 +36,7 @@ Các dữ liệu sau chỉ được gửi cho Công ty khi người dùng tự n
 - Nội dung trong email hỗ trợ.
 - Tệp đính kèm trong email hỗ trợ.
 - Lịch làm việc được gửi thông qua chức năng gửi lịch làm việc.
+- Thông tin liên hệ và ý kiến được nhập khi gửi lịch làm việc, cùng với mã định danh thiết bị (IDFV trên iOS, Android ID trên Android).
 
 Lịch làm việc đã gửi chỉ được nhà phát triển xem xét nhằm cải thiện cơ sở dữ liệu lịch làm việc mặc định.
 
@@ -44,12 +45,12 @@ Lịch làm việc đã gửi chỉ được nhà phát triển xem xét nhằm 
 Để cung cấp, duy trì và cải thiện Ứng dụng, các dữ liệu sau có thể được xử lý tự động:
 
 - Mẫu thiết bị.
-- Phiên bản iOS.
+- Phiên bản hệ điều hành (iOS/Android).
 - Phiên bản Ứng dụng.
 - Thông tin sử dụng Ứng dụng.
 - Thông tin sự cố và chẩn đoán.
 - Thông tin hiệu suất.
-- Mã định danh quảng cáo (Advertising Identifier, IDFA) và thông tin liên quan đến quảng cáo, nếu áp dụng và sau khi có sự đồng ý của người dùng khi cần thiết.
+- Mã định danh quảng cáo (IDFA trên iOS, ID quảng cáo trên Android) và thông tin liên quan đến quảng cáo, nếu áp dụng và sau khi có sự đồng ý của người dùng khi cần thiết.
 
 Những dữ liệu này có thể được xử lý thông qua Google Firebase, Google AdMob và các dịch vụ trung gian quảng cáo.
 
@@ -116,6 +117,8 @@ Lịch làm việc chỉ được gửi cho Công ty khi người dùng chủ đ
 Lịch làm việc đã gửi chỉ được sử dụng để xem xét và cải thiện cơ sở dữ liệu lịch làm việc mặc định.
 
 Lịch làm việc cá nhân không được gửi tự nguyện sẽ chỉ được lưu trên thiết bị của người dùng và không được truyền đến máy chủ của Công ty.
+
+Tuy nhiên, một số thông tin như loại lịch làm việc, số lượng tổ và tên công ty nơi người dùng làm việc có thể được xử lý dưới dạng số liệu thống kê sử dụng Ứng dụng.
 
 ---
 
@@ -187,4 +190,4 @@ ShiftKing sử dụng, trong số các dịch vụ khác, các dịch vụ của
 
 ---
 
-**Ngày có hiệu lực:** 5 tháng 7 năm 2026
+**Ngày có hiệu lực:** 30 tháng 12 năm 2026

@@ -27,7 +27,7 @@ La Empresa no utiliza los datos personales para finalidades distintas de las des
 
 ShiftKing no requiere registro ni inicio de sesión.
 
-La Empresa no recopila directamente, a través de la Aplicación, datos personales como el nombre, el número de teléfono o la dirección de correo electrónico del usuario.
+Salvo los datos que el usuario proporcione voluntariamente según el apartado 2.2, la Empresa no recopila directamente, a través de la Aplicación, datos personales como el nombre, el número de teléfono o la dirección de correo electrónico del usuario.
 
 ### 2.2 Datos proporcionados voluntariamente por el usuario
 
@@ -36,6 +36,7 @@ Los siguientes datos solo se transmiten a la Empresa cuando el usuario decide pr
 - Contenido incluido en correos electrónicos de soporte.
 - Archivos adjuntos a correos electrónicos de soporte.
 - Horarios de trabajo enviados mediante la función de envío de horarios.
+- Datos de contacto y comentarios introducidos al enviar un horario, junto con un identificador del dispositivo (IDFV en iOS, Android ID en Android).
 
 Los horarios enviados son revisados por el desarrollador únicamente con el fin de mejorar la base de datos de horarios predeterminados.
 
@@ -44,12 +45,12 @@ Los horarios enviados son revisados por el desarrollador únicamente con el fin 
 Para proporcionar, mantener y mejorar la Aplicación, pueden tratarse automáticamente los siguientes datos:
 
 - Modelo del dispositivo.
-- Versión de iOS.
+- Versión del sistema operativo (iOS/Android).
 - Versión de la Aplicación.
 - Información de uso de la Aplicación.
 - Información de fallos y diagnóstico.
 - Información de rendimiento.
-- Identificador de publicidad (Advertising Identifier, IDFA) e información relacionada con publicidad, cuando corresponda y, si es necesario, tras obtener el consentimiento del usuario.
+- Identificador de publicidad (IDFA en iOS, ID de publicidad en Android) e información relacionada con publicidad, cuando corresponda y, si es necesario, tras obtener el consentimiento del usuario.
 
 Estos datos pueden tratarse a través de Google Firebase, Google AdMob y servicios de mediación publicitaria.
 
@@ -116,6 +117,8 @@ Los horarios solo se transmiten a la Empresa cuando el usuario decide enviarlos 
 Los horarios enviados se utilizan exclusivamente para su revisión y para mejorar la base de datos de horarios predeterminados.
 
 Los horarios personales que no se envían voluntariamente permanecen almacenados únicamente en el dispositivo del usuario y no se transmiten a los servidores de la Empresa.
+
+No obstante, determinados datos, como el tipo de horario, el número de equipos de turno y el nombre de la empresa donde trabaja el usuario, pueden tratarse como estadísticas de uso de la Aplicación.
 
 ---
 
@@ -187,4 +190,4 @@ Para obtener más información sobre cómo estos servicios tratan los datos pers
 
 ---
 
-**Fecha de entrada en vigor:** 5 de julio de 2026
+**Fecha de entrada en vigor:** 30 de diciembre de 2026

@@ -27,7 +27,7 @@ La Empresa no utiliza la información personal para fines distintos de los descr
 
 ShiftKing no requiere registro ni inicio de sesión.
 
-La Empresa no recopila directamente datos personales como nombre, número de teléfono o dirección de correo electrónico a través de la aplicación.
+Salvo la información que el usuario proporcione voluntariamente según la sección 2.2, la Empresa no recopila directamente datos personales como nombre, número de teléfono o dirección de correo electrónico a través de la aplicación.
 
 ### 2.2 Información proporcionada voluntariamente
 
@@ -36,6 +36,7 @@ La siguiente información solo se envía a la Empresa cuando el usuario decide p
 - Contenido de los correos electrónicos de soporte.
 - Archivos adjuntos enviados en correos electrónicos de soporte.
 - Horarios de trabajo enviados mediante la función de envío de horarios.
+- Datos de contacto y comentarios ingresados al enviar un horario, junto con un identificador del dispositivo (IDFV en iOS, Android ID en Android).
 
 Los horarios enviados son revisados únicamente para mejorar la base de datos de horarios predeterminados.
 
@@ -44,12 +45,12 @@ Los horarios enviados son revisados únicamente para mejorar la base de datos de
 La aplicación puede recopilar automáticamente la siguiente información:
 
 - Modelo del dispositivo.
-- Versión de iOS.
+- Versión del sistema operativo (iOS/Android).
 - Versión de la aplicación.
 - Información de uso.
 - Información sobre fallos y diagnósticos.
 - Información de rendimiento.
-- Identificador de publicidad (IDFA) e información relacionada con publicidad, cuando corresponda y con el consentimiento del usuario cuando sea necesario.
+- Identificador de publicidad (IDFA en iOS, ID de publicidad en Android) e información relacionada con publicidad, cuando corresponda y con el consentimiento del usuario cuando sea necesario.
 
 Esta información puede procesarse mediante Google Firebase, Google AdMob y servicios de mediación publicitaria.
 
@@ -106,6 +107,8 @@ Los horarios solo se envían cuando el usuario decide hacerlo expresamente.
 Los horarios enviados son revisados únicamente para mejorar la base de datos de horarios predeterminados.
 
 Los horarios personales que no sean enviados permanecen únicamente en el dispositivo del usuario.
+
+Sin embargo, cierta información, como el tipo de horario, el número de equipos de turno y el nombre de la empresa donde trabaja el usuario, puede procesarse como estadísticas de uso de la aplicación.
 
 ---
 
@@ -169,4 +172,4 @@ Consulte las políticas de privacidad de cada proveedor para obtener más inform
 
 ---
 
-**Fecha de entrada en vigor:** 5 de julio de 2026
+**Fecha de entrada en vigor:** 30 de diciembre de 2026

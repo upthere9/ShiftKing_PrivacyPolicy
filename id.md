@@ -27,7 +27,7 @@ Perusahaan tidak menggunakan data pribadi untuk tujuan selain yang dijelaskan di
 
 ShiftKing tidak memerlukan pendaftaran maupun login.
 
-Perusahaan tidak secara langsung mengumpulkan data pribadi seperti nama, nomor telepon, atau alamat email melalui Aplikasi.
+Kecuali data yang diberikan sendiri oleh pengguna sebagaimana dijelaskan pada bagian 2.2, Perusahaan tidak secara langsung mengumpulkan data pribadi seperti nama, nomor telepon, atau alamat email melalui Aplikasi.
 
 ### 2.2 Data yang Diberikan Secara Sukarela
 
@@ -36,6 +36,7 @@ Data berikut hanya dikirimkan kepada Perusahaan apabila pengguna memilih untuk m
 - Isi email dukungan.
 - File yang dilampirkan pada email dukungan.
 - Jadwal kerja yang dikirim melalui fitur pengiriman jadwal.
+- Informasi kontak dan komentar yang dimasukkan saat mengirim jadwal, beserta pengidentifikasi perangkat (IDFV di iOS, Android ID di Android).
 
 Jadwal yang dikirim hanya ditinjau oleh pengembang untuk meningkatkan basis data jadwal kerja bawaan.
 
@@ -44,12 +45,12 @@ Jadwal yang dikirim hanya ditinjau oleh pengembang untuk meningkatkan basis data
 Untuk menyediakan, memelihara, dan meningkatkan Aplikasi, data berikut dapat diproses secara otomatis:
 
 - Model perangkat.
-- Versi iOS.
+- Versi sistem operasi (iOS/Android).
 - Versi Aplikasi.
 - Informasi penggunaan Aplikasi.
 - Informasi kerusakan (crash) dan diagnostik.
 - Informasi kinerja.
-- Advertising Identifier (IDFA) dan informasi terkait iklan, jika berlaku dan setelah memperoleh persetujuan pengguna apabila diwajibkan.
+- Pengidentifikasi iklan (IDFA di iOS, ID Iklan di Android) dan informasi terkait iklan, jika berlaku dan setelah memperoleh persetujuan pengguna apabila diwajibkan.
 
 Data ini dapat diproses melalui Google Firebase, Google AdMob, dan layanan mediasi iklan.
 
@@ -114,6 +115,8 @@ Jadwal hanya dikirim kepada Perusahaan apabila pengguna secara eksplisit memilih
 Jadwal yang dikirim hanya digunakan untuk ditinjau dan meningkatkan basis data jadwal kerja bawaan.
 
 Jadwal pribadi yang tidak dikirim tetap disimpan hanya di perangkat pengguna dan tidak dikirim ke server Perusahaan.
+
+Namun, sebagian informasi, seperti jenis jadwal, jumlah regu, dan nama perusahaan tempat pengguna bekerja, dapat diproses sebagai statistik penggunaan Aplikasi.
 
 ---
 
@@ -185,4 +188,4 @@ Silakan lihat kebijakan privasi masing-masing penyedia layanan untuk informasi l
 
 ---
 
-**Tanggal Berlaku:** 5 Juli 2026
+**Tanggal Berlaku:** 30 Desember 2026

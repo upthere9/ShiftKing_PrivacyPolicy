@@ -27,7 +27,7 @@ Firma nie wykorzystuje danych osobowych do celów innych niż opisane powyżej.
 
 ShiftKing nie wymaga rejestracji ani logowania.
 
-Firma nie zbiera bezpośrednio za pośrednictwem Aplikacji danych osobowych, takich jak imię i nazwisko, numer telefonu czy adres e-mail.
+Z wyjątkiem danych przekazywanych dobrowolnie przez użytkownika zgodnie z punktem 2.2 Firma nie zbiera bezpośrednio za pośrednictwem Aplikacji danych osobowych, takich jak imię i nazwisko, numer telefonu czy adres e-mail.
 
 ### 2.2 Dane przekazywane dobrowolnie przez użytkownika
 
@@ -36,6 +36,7 @@ Następujące dane są przekazywane Firmie wyłącznie wtedy, gdy użytkownik do
 - Treść wiadomości e-mail wysyłanych do pomocy technicznej.
 - Pliki dołączone do wiadomości e-mail.
 - Grafiki pracy przesłane za pomocą funkcji przesyłania grafików.
+- Dane kontaktowe i komentarze wpisane podczas przesyłania grafiku wraz z identyfikatorem urządzenia (iOS: IDFV, Android: Android ID).
 
 Przesłane grafiki są wykorzystywane wyłącznie do ulepszania domyślnej bazy grafików.
 
@@ -44,12 +45,12 @@ Przesłane grafiki są wykorzystywane wyłącznie do ulepszania domyślnej bazy 
 W celu świadczenia, utrzymania i ulepszania Aplikacji mogą być automatycznie przetwarzane następujące dane:
 
 - Model urządzenia.
-- Wersja systemu iOS.
+- Wersja systemu operacyjnego (iOS/Android).
 - Wersja Aplikacji.
 - Informacje o korzystaniu z Aplikacji.
 - Informacje o awariach i diagnostyce.
 - Informacje o wydajności.
-- Identyfikator reklamowy (Advertising Identifier, IDFA) oraz informacje związane z reklamami, jeśli ma to zastosowanie i po uzyskaniu zgody użytkownika, gdy jest to wymagane.
+- Identyfikator reklamowy (iOS: IDFA, Android: identyfikator wyświetlania reklam) oraz informacje związane z reklamami, jeśli ma to zastosowanie i po uzyskaniu zgody użytkownika, gdy jest to wymagane.
 
 Dane te mogą być przetwarzane za pośrednictwem Google Firebase, Google AdMob oraz usług pośrednictwa reklamowego.
 
@@ -110,6 +111,8 @@ Grafiki są przesyłane do Firmy wyłącznie wtedy, gdy użytkownik wyraźnie zd
 Przesłane grafiki służą wyłącznie do przeglądu i ulepszania domyślnej bazy grafików.
 
 Grafiki, które nie zostały dobrowolnie przesłane, pozostają wyłącznie na urządzeniu użytkownika.
+
+Niektóre informacje, takie jak rodzaj grafiku, liczba brygad i nazwa firmy, w której pracuje użytkownik, mogą jednak być przetwarzane jako statystyki korzystania z Aplikacji.
 
 ---
 
@@ -173,4 +176,4 @@ Więcej informacji można znaleźć w politykach prywatności poszczególnych do
 
 ---
 
-**Data wejścia w życie:** 5 lipca 2026 r.
+**Data wejścia w życie:** 30 grudnia 2026 r.

@@ -27,7 +27,7 @@ Het Bedrijf gebruikt persoonsgegevens niet voor andere doeleinden dan hierboven 
 
 Voor ShiftKing zijn geen registratie of aanmelding vereist.
 
-Het Bedrijf verzamelt via de App niet rechtstreeks persoonsgegevens zoals naam, telefoonnummer of e-mailadres.
+Behalve wanneer de gebruiker deze zelf verstrekt zoals beschreven in paragraaf 2.2, verzamelt het Bedrijf via de App niet rechtstreeks persoonsgegevens zoals naam, telefoonnummer of e-mailadres.
 
 ### 2.2 Gegevens die vrijwillig door de gebruiker worden verstrekt
 
@@ -36,6 +36,7 @@ De volgende gegevens worden alleen aan het Bedrijf verstrekt wanneer de gebruike
 - Inhoud van ondersteunings-e-mails.
 - Bijlagen bij ondersteunings-e-mails.
 - Werkroosters die via de functie voor het indienen van roosters worden verzonden.
+- Contactgegevens en opmerkingen die bij het indienen van een rooster worden ingevoerd, samen met een apparaat-ID (IDFV op iOS, Android ID op Android).
 
 Ingediende werkroosters worden uitsluitend beoordeeld om de standaardroosterdatabase te verbeteren.
 
@@ -44,12 +45,12 @@ Ingediende werkroosters worden uitsluitend beoordeeld om de standaardroosterdata
 Om de App te leveren, onderhouden en verbeteren kunnen de volgende gegevens automatisch worden verwerkt:
 
 - Apparaatmodel.
-- iOS-versie.
+- Versie van het besturingssysteem (iOS/Android).
 - App-versie.
 - Gebruiksinformatie van de App.
 - Crash- en diagnostische informatie.
 - Prestatiegegevens.
-- Advertentie-ID (Advertising Identifier, IDFA) en advertentiegerelateerde informatie, indien van toepassing en, indien vereist, na toestemming van de gebruiker.
+- Advertentie-ID (IDFA op iOS, advertentie-ID op Android) en advertentiegerelateerde informatie, indien van toepassing en, indien vereist, na toestemming van de gebruiker.
 
 Deze gegevens kunnen worden verwerkt via Google Firebase, Google AdMob en advertentiebemiddelingsdiensten.
 
@@ -112,6 +113,8 @@ Werkroosters worden alleen naar het Bedrijf verzonden wanneer de gebruiker daar 
 Ingediende werkroosters worden uitsluitend gebruikt om de standaardroosterdatabase te beoordelen en te verbeteren.
 
 Persoonlijke werkroosters die niet vrijwillig worden ingediend, blijven uitsluitend op het apparaat van de gebruiker opgeslagen en worden niet naar de servers van het Bedrijf verzonden.
+
+Bepaalde informatie, zoals het type rooster, het aantal ploegen en de naam van het bedrijf waar de gebruiker werkt, kan echter worden verwerkt als gebruiksstatistieken van de App.
 
 ---
 
@@ -183,4 +186,4 @@ Raadpleeg het privacybeleid van de betreffende dienstverlener voor meer informat
 
 ---
 
-**Ingangsdatum:** 5 juli 2026
+**Ingangsdatum:** 30 december 2026

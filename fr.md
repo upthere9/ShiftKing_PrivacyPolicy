@@ -27,7 +27,7 @@ La Société n’utilise pas les données personnelles à d’autres fins que ce
 
 ShiftKing ne nécessite ni inscription ni connexion.
 
-La Société ne collecte pas directement, par l’intermédiaire de l’Application, des données personnelles telles que le nom, le numéro de téléphone ou l’adresse e-mail de l’utilisateur.
+À l’exception des données que l’utilisateur choisit de fournir conformément à la section 2.2, la Société ne collecte pas directement, par l’intermédiaire de l’Application, des données personnelles telles que le nom, le numéro de téléphone ou l’adresse e-mail de l’utilisateur.
 
 ### 2.2 Données fournies volontairement par l’utilisateur
 
@@ -36,6 +36,7 @@ Les données suivantes ne sont transmises à la Société que lorsque l’utilis
 - Contenu inclus dans les e-mails d’assistance.
 - Fichiers joints aux e-mails d’assistance.
 - Plannings de travail soumis via la fonction d’envoi de plannings.
+- Coordonnées et commentaires saisis lors de l’envoi d’un planning, ainsi qu’un identifiant de l’appareil (IDFV sur iOS, Android ID sur Android).
 
 Les plannings soumis sont examinés par le développeur uniquement dans le but d’améliorer la base de données des plannings par défaut.
 
@@ -44,12 +45,12 @@ Les plannings soumis sont examinés par le développeur uniquement dans le but d
 Afin de fournir, maintenir et améliorer l’Application, les données suivantes peuvent être traitées automatiquement :
 
 - Modèle de l’appareil.
-- Version d’iOS.
+- Version du système d’exploitation (iOS/Android).
 - Version de l’Application.
 - Informations d’utilisation de l’Application.
 - Informations relatives aux plantages et diagnostics.
 - Informations de performance.
-- Identifiant publicitaire (Advertising Identifier, IDFA) et informations liées à la publicité, le cas échéant et, si nécessaire, après obtention du consentement de l’utilisateur.
+- Identifiant publicitaire (IDFA sur iOS, Advertising ID sur Android) et informations liées à la publicité, le cas échéant et, si nécessaire, après obtention du consentement de l’utilisateur.
 
 Ces données peuvent être traitées par Google Firebase, Google AdMob et des services de médiation publicitaire.
 
@@ -116,6 +117,8 @@ Les plannings ne sont transmis à la Société que lorsque l’utilisateur chois
 Les plannings envoyés sont utilisés exclusivement pour examen et pour améliorer la base de données des plannings par défaut.
 
 Les plannings personnels qui ne sont pas envoyés volontairement restent stockés uniquement sur l’appareil de l’utilisateur et ne sont pas transmis aux serveurs de la Société.
+
+Toutefois, certaines informations, telles que le type de planning, le nombre d’équipes et le nom de l’entreprise de l’utilisateur, peuvent être traitées en tant que statistiques d’utilisation de l’Application.
 
 ---
 
@@ -187,4 +190,4 @@ Pour plus d’informations sur la manière dont ces services traitent les donné
 
 ---
 
-**Date d’entrée en vigueur :** 5 juillet 2026
+**Date d’entrée en vigueur :** 30 décembre 2026

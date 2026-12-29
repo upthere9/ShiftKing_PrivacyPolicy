@@ -27,7 +27,7 @@ Das Unternehmen verwendet personenbezogene Daten nicht für andere Zwecke als di
 
 ShiftKing erfordert keine Registrierung und keinen Login.
 
-Das Unternehmen erhebt über die App nicht direkt personenbezogene Daten wie Name, Telefonnummer oder E-Mail-Adresse des Nutzers.
+Das Unternehmen erhebt über die App nicht direkt personenbezogene Daten wie Name, Telefonnummer oder E-Mail-Adresse des Nutzers, es sei denn, der Nutzer stellt diese gemäß Abschnitt 2.2 selbst bereit.
 
 ### 2.2 Informationen, die der Nutzer freiwillig bereitstellt
 
@@ -36,6 +36,7 @@ Die folgenden Informationen werden nur dann an das Unternehmen übermittelt, wen
 - Inhalte von Support-E-Mails
 - Dateien, die einer Support-E-Mail beigefügt werden
 - Schichtpläne, die über die Funktion zur Einreichung von Schichtplänen freiwillig übermittelt werden
+- Kontaktdaten und Kommentare, die der Nutzer beim Einreichen eines Schichtplans eingibt, zusammen mit einer Gerätekennung (iOS: IDFV, Android: Android-ID)
 
 Eingereichte Schichtpläne werden vom Entwickler ausschließlich zum Zweck der Verbesserung der Standard-Schichtplandatenbank geprüft.
 
@@ -44,12 +45,12 @@ Eingereichte Schichtpläne werden vom Entwickler ausschließlich zum Zweck der V
 Zur Bereitstellung, Wartung und Verbesserung der App können die folgenden Informationen automatisch verarbeitet werden:
 
 - Gerätemodell
-- iOS-Version
+- Betriebssystemversion (iOS/Android)
 - App-Version
 - Informationen zur App-Nutzung
 - Absturz- und Diagnoseinformationen
 - Leistungsinformationen
-- Werbe-ID (Advertising Identifier, IDFA) und werbebezogene Informationen, sofern anwendbar und, falls erforderlich, nach Einholung der Zustimmung des Nutzers
+- Werbekennung (iOS: IDFA, Android: Werbe-ID) und werbebezogene Informationen, sofern anwendbar und, falls erforderlich, nach Einholung der Zustimmung des Nutzers
 
 Diese Informationen können über Google Firebase, Google AdMob und Werbevermittlungsdienste verarbeitet werden.
 
@@ -116,6 +117,8 @@ Schichtpläne werden nur dann an das Unternehmen übermittelt, wenn der Nutzer d
 Eingereichte Schichtpläne werden ausschließlich zum Zweck der Prüfung und Verbesserung der Standard-Schichtplandatenbank verwendet.
 
 Persönliche Schichtpläne, die nicht freiwillig eingereicht werden, bleiben ausschließlich auf dem Gerät des Nutzers gespeichert und werden nicht an die Server des Unternehmens übermittelt.
+
+Bestimmte Angaben, etwa die Art des Schichtplans, die Anzahl der Schichtgruppen und der Name des Arbeitgebers des Nutzers, können jedoch als App-Nutzungsstatistik verarbeitet werden.
 
 ---
 
@@ -187,4 +190,4 @@ Weitere Informationen darüber, wie diese Dienste personenbezogene Daten verarbe
 
 ---
 
-**Datum des Inkrafttretens:** 5. Juli 2026
+**Datum des Inkrafttretens:** 30. Dezember 2026

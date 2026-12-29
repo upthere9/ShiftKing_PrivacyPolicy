@@ -27,7 +27,7 @@ La Società non utilizza i dati personali per finalità diverse da quelle sopra 
 
 ShiftKing non richiede registrazione né accesso tramite account.
 
-La Società non raccoglie direttamente, tramite l’Applicazione, dati personali quali nome, numero di telefono o indirizzo e-mail dell’utente.
+Ad eccezione dei dati forniti volontariamente dall’utente come descritto nella sezione 2.2, la Società non raccoglie direttamente, tramite l’Applicazione, dati personali quali nome, numero di telefono o indirizzo e-mail dell’utente.
 
 ### 2.2 Dati forniti volontariamente dall’utente
 
@@ -36,6 +36,7 @@ I seguenti dati vengono trasmessi alla Società solo quando l’utente sceglie v
 - Contenuto incluso nelle e-mail di assistenza.
 - File allegati alle e-mail di assistenza.
 - Turni di lavoro inviati tramite la funzione di invio dei turni.
+- Recapiti e commenti inseriti al momento dell’invio dei turni, insieme a un identificativo del dispositivo (IDFV su iOS, Android ID su Android).
 
 I turni inviati vengono esaminati dallo sviluppatore esclusivamente per migliorare il database dei turni predefiniti.
 
@@ -44,12 +45,12 @@ I turni inviati vengono esaminati dallo sviluppatore esclusivamente per migliora
 Per fornire, mantenere e migliorare l’Applicazione, possono essere trattati automaticamente i seguenti dati:
 
 - Modello del dispositivo.
-- Versione di iOS.
+- Versione del sistema operativo (iOS/Android).
 - Versione dell’Applicazione.
 - Informazioni sull’utilizzo dell’Applicazione.
 - Informazioni su arresti anomali e diagnostica.
 - Informazioni sulle prestazioni.
-- Identificativo pubblicitario (Advertising Identifier, IDFA) e informazioni relative alla pubblicità, ove applicabile e, se necessario, previo consenso dell’utente.
+- Identificativo pubblicitario (IDFA su iOS, ID pubblicità su Android) e informazioni relative alla pubblicità, ove applicabile e, se necessario, previo consenso dell’utente.
 
 Questi dati possono essere trattati tramite Google Firebase, Google AdMob e servizi di mediazione pubblicitaria.
 
@@ -116,6 +117,8 @@ I turni vengono trasmessi alla Società solo quando l’utente sceglie espressam
 I turni inviati vengono utilizzati esclusivamente per la revisione e per migliorare il database dei turni predefiniti.
 
 I turni personali che non vengono inviati volontariamente rimangono archiviati solo sul dispositivo dell’utente e non vengono trasmessi ai server della Società.
+
+Tuttavia, alcune informazioni, come il tipo di turno, il numero di squadre e il nome dell’azienda dell’utente, possono essere trattate come statistiche di utilizzo dell’Applicazione.
 
 ---
 
@@ -187,4 +190,4 @@ Per ulteriori informazioni su come questi servizi trattano i dati personali, con
 
 ---
 
-**Data di entrata in vigore:** 5 luglio 2026
+**Data di entrata in vigore:** 30 dicembre 2026
